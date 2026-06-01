@@ -1,0 +1,13 @@
+{
+  "GET:/": {
+    "statusCode": 200,
+    "headers": {
+      "content-type": "text/plain",
+      "date": "Sun, 31 May 2026 09:19:27 GMT",
+      "connection": "keep-alive",
+      "keep-alive": "timeout=5",
+      "transfer-encoding": "chunked"
+    },
+    "body": "aGVsbG8gZnJvbSBzZXJ2ZXI="
+  }
+}
